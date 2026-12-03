@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Carlos 👋</h1>
 <p align="center">
-  <b>Full Stack Engineer</b> · Java/Spring Boot · React/TypeScript · AWS · AI
+  <b>Full Stack Engineer</b> · Java/Spring Boot/Quarkus · React/TypeScript · AWS · AI
 </p>
 
 <p align="center">
